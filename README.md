@@ -100,6 +100,29 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Loyverse Agentic Access](https://apis.io/agentic-access/loyverse/loyverse-agentic-access/)
 
+#### JSON Schema (12)
+
+The data models the API reads and writes.
+
+- [Category](https://apis.io/schemas/loyverse/loyverse-category/)
+- [Customer](https://apis.io/schemas/loyverse/loyverse-customer/)
+- [CustomersPage](https://apis.io/schemas/loyverse/loyverse-customers-page/)
+- [Employee](https://apis.io/schemas/loyverse/loyverse-employee/)
+- [InventoryLevel](https://apis.io/schemas/loyverse/loyverse-inventory-level/)
+- [InventoryPage](https://apis.io/schemas/loyverse/loyverse-inventory-page/)
+- [Item](https://apis.io/schemas/loyverse/loyverse-item/)
+- [ItemsPage](https://apis.io/schemas/loyverse/loyverse-items-page/)
+- [Receipt](https://apis.io/schemas/loyverse/loyverse-receipt/)
+- [ReceiptsPage](https://apis.io/schemas/loyverse/loyverse-receipts-page/)
+- [Store](https://apis.io/schemas/loyverse/loyverse-store/)
+- [StoresPage](https://apis.io/schemas/loyverse/loyverse-stores-page/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Loyverse Context](https://apis.io/jsonld/loyverse/loyverse-context/)
+
 #### Collections (16)
 
 Postman and Open Collection request collections.
@@ -121,11 +144,44 @@ Postman and Open Collection request collections.
 - [Loyverse Categories Suppliers API](https://apis.io/collections/loyverse/open-loyverse-suppliers-api/)
 - [Loyverse Categories Taxes API](https://apis.io/collections/loyverse/open-loyverse-taxes-api/)
 
-#### Security (1)
+#### Overlays (15)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Loyverse Categories Api Phrasing Overlay](https://apis.io/overlays/loyverse/loyverse-categories-api-phrasing-overlay/)
+- [Loyverse Customers Api Phrasing Overlay](https://apis.io/overlays/loyverse/loyverse-customers-api-phrasing-overlay/)
+- [Loyverse Discounts Api Phrasing Overlay](https://apis.io/overlays/loyverse/loyverse-discounts-api-phrasing-overlay/)
+- [Loyverse Employees Api Phrasing Overlay](https://apis.io/overlays/loyverse/loyverse-employees-api-phrasing-overlay/)
+- [Loyverse Inventory Api Phrasing Overlay](https://apis.io/overlays/loyverse/loyverse-inventory-api-phrasing-overlay/)
+- [Loyverse Items Api Phrasing Overlay](https://apis.io/overlays/loyverse/loyverse-items-api-phrasing-overlay/)
+- [Loyverse Merchants Api Phrasing Overlay](https://apis.io/overlays/loyverse/loyverse-merchants-api-phrasing-overlay/)
+- [Loyverse Modifiers Api Phrasing Overlay](https://apis.io/overlays/loyverse/loyverse-modifiers-api-phrasing-overlay/)
+- [Loyverse Payment Types Api Phrasing Overlay](https://apis.io/overlays/loyverse/loyverse-payment-types-api-phrasing-overlay/)
+- [Loyverse Pos Devices Api Phrasing Overlay](https://apis.io/overlays/loyverse/loyverse-pos-devices-api-phrasing-overlay/)
+- [Loyverse Receipts Api Phrasing Overlay](https://apis.io/overlays/loyverse/loyverse-receipts-api-phrasing-overlay/)
+- [Loyverse Shifts Api Phrasing Overlay](https://apis.io/overlays/loyverse/loyverse-shifts-api-phrasing-overlay/)
+- [Loyverse Stores Api Phrasing Overlay](https://apis.io/overlays/loyverse/loyverse-stores-api-phrasing-overlay/)
+- [Loyverse Suppliers Api Phrasing Overlay](https://apis.io/overlays/loyverse/loyverse-suppliers-api-phrasing-overlay/)
+- [Loyverse Taxes Api Phrasing Overlay](https://apis.io/overlays/loyverse/loyverse-taxes-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Loyverse API Rules](https://apis.io/rules/loyverse/loyverse-rules/)
+
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Loyverse Authentication](https://apis.io/security/loyverse/loyverse-authentication/)
+- [Loyverse Domain Security](https://apis.io/security/loyverse/loyverse-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Loyverse Scopes](https://apis.io/scopes/loyverse/loyverse-scopes/)
 
 #### Plans and pricing (1)
 
@@ -151,24 +207,29 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://loyverse.com)
 - [Documentation](https://developer.loyverse.com/docs/)
+- [Getting started](https://help.loyverse.com/help/start)
+- [Pricing](https://loyverse.com/pricing)
 - [Sign up](https://developer.loyverse.com)
 - [Support](https://help.loyverse.com/help/api-marketplace)
 - [Blog](https://loyverse.com/blog)
+- [Terms of service](https://loyverse.com/terms-use)
+- [Privacy policy](https://loyverse.com/privacy-policy)
+- [Status](https://loyverse.statuspage.io)
 
 ## API Evangelist rating
 
-**Kin Score 27.7** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 30.7** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 46.8 |
-| Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Discoverability | 73.2 |
+| Contract quality | 50.9 |
+| Contract governance | 13.6 |
+| Operational transparency | 7.1 |
 | Developer ergonomics | 36.9 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 20.1** — agent-aware
+**Agent readiness 26.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -178,7 +239,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -191,6 +252,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 5.4** — Payments
 
